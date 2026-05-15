@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3 uid="uid://wizard_enemy"]
+
+[ext_resource type="Script" path="res://scripts/entity/wizard_enemy.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/core/attribute_system.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/combat/combat_system.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/entity/ai_controller.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/items/loot_table.gd" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/entities/magic_bolt.tscn" id="6"]
+
+[node name="WizardEnemy" type="CharacterBody3D"]
+script = ExtResource("1")
+collision_layer = 1
+collision_mask = 1
+
+[node name="AttributeSystem" type="Node" parent="."]
+script = ExtResource("2")
+
+[node name="CombatSystem" type="Node" parent="."]
+script = ExtResource("3")
+
+[node name="AIController" type="Node" parent="."]
+script = ExtResource("4")
+
+[node name="LootTable" type="Node" parent="."]
+script = ExtResource("5")
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+texture = SubResource("WizardTexture")
+scale = Vector3(1.0, 1.0, 1.0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape")
+
+[sub_resource id="WizardTexture" type="AtlasTexture"]
+atlas = SubResource("WizardAtlas")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource id="WizardAtlas" type="Texture2D"]
+stream = ExtResource("WizardSprite")
+
+[ext_resource type="Texture2D" path="res://art/generated/wizard_idle_0_0.png" id="WizardSprite"]
+
+[sub_resource id="CapsuleShape" type="CapsuleShape"]
+radius = 0.4
+height = 1.8

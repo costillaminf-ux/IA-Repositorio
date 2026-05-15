@@ -1,0 +1,41 @@
+[gd_scene load_steps=3 format=3 uid="uid://magic_bolt"]
+
+[ext_resource type="ShaderMaterial" path="res://shaders/particle_additive.gdshader" id="1"]
+[ext_resource type="ShaderMaterial" path="res://shaders/pixel_art_sprite.gdshader" id="2"]
+
+[node name="MagicBolt" type="Area3D"]
+monitoring = true
+monitorable = true
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+texture = SubResource("BoltTexture")
+scale = Vector3(0.4, 0.4, 0.4)
+material = SubResource("AdditiveMaterial")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CircleShape")
+
+[node name="GlowParticles" type="GPUParticles3D" parent="."]
+amount = 4
+lifetime = 0.4
+one_shot = false
+speed_scale = 1.5
+pre_process = 0.1
+explosiveness = 0.6
+randomness = 0.3
+lifetime_randomness = 0.4
+
+[sub_resource id="BoltTexture" type="AtlasTexture"]
+atlas = SubResource("BoltAtlas")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource id="BoltAtlas" type="Texture2D"]
+stream = ExtResource("MagicBoltSprite")
+
+[ext_resource type="Texture2D" path="res://art/generated/particle_circle_1.png" id="MagicBoltSprite"]
+
+[sub_resource id="AdditiveMaterial" type="ShaderMaterial"]
+shader = ExtResource("1")
+
+[sub_resource id="CircleShape" type="CircleShape"]
+radius = 0.2

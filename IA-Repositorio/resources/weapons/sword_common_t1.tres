@@ -1,0 +1,20 @@
+[gd_resource type="WeaponSystem" load_steps=2 format=3]
+
+[ext_resource path="res://scripts/combat/weapon_system.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource(1)
+weapon_name = "Iron Sword"
+weapon_type = 0
+rarity = 0
+tier = 1
+base_damage = 10.0
+damage_type = 0
+element = 0
+attack_speed = 1.0
+range = 1.8
+durability = 100.0
+max_durability = 100.0
+upgrade_level = 0
+sockets = 0
+runes = []

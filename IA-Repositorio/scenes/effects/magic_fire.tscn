@@ -1,0 +1,49 @@
+[gd_scene load_steps=2 format=3 uid="uid://magic_fire"]
+
+[ext_resource type="ShaderMaterial" path="res://shaders/particle_additive.gdshader" id="1"]
+
+[node name="FireEffect" type="GPUParticles3D"]
+amount = 20
+one_shot = false
+lifetime = 0.8
+pre_process = 0.1
+speed_scale = 1.5
+explosiveness = 0.8
+randomness = 0.3
+lifetime_randomness = 0.4
+speed_scale_randomness = 0.2
+rotation_angular = Vector3(0, 0, 2)
+rotation_randomness = 0.5
+
+[sub_resource id="ProcessMaterial" type="ParticleProcessMaterial"]
+lifetime = 0.8
+one_shot = false
+speed_scale = 1.5
+speed_scale_randomness = 0.2
+angular_velocity = Vector3(0, 0, 2)
+angular_velocity_randomness = 0.5
+orbit_velocity = Vector3(0, 0, 0)
+orbit_velocity_randomness = 0
+linear_accel = Vector3(0, 1, 0)
+linear_accel_randomness = Vector3(0, 0, 0)
+tangent_accel = 0
+size_start = 0.4
+size_end = 0.0
+size_curve = Curve.new()
+color = Color(1.0, 0.4, 0.0)
+color_ramp = Gradient.new()
+emission_shape = 1
+emission_sphere_radius = 0.1
+texture = SubResource("Texture")
+anim_speed = 0
+anim_frames = Vector2i(1, 1)
+anim_loop = false
+
+[sub_resource id="Texture" type="AtlasTexture"]
+atlas = SubResource("ParticleAtlas")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource id="ParticleAtlas" type="Texture2D"]
+stream = ExtResource("FireParticle")
+
+[ext_resource type="Texture2D" path="res://art/generated/particle_circle_0.png" id="FireParticle"]

@@ -1,0 +1,48 @@
+[gd_scene load_steps=4 format=3 uid="uid://archer_enemy"]
+
+[ext_resource type="Script" path="res://scripts/entity/archer_enemy.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/core/attribute_system.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/combat/combat_system.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/entity/ai_controller.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/items/loot_table.gd" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/entities/arrow_projectile.tscn" id="6"]
+
+[node name="ArcherEnemy" type="CharacterBody3D"]
+script = ExtResource("1")
+collision_layer = 1
+collision_mask = 1
+
+[node name="AttributeSystem" type="Node" parent="."]
+script = ExtResource("2")
+
+[node name="CombatSystem" type="Node" parent="."]
+script = ExtResource("3")
+
+[node name="AIController" type="Node" parent="."]
+script = ExtResource("4")
+
+[node name="LootTable" type="Node" parent="."]
+script = ExtResource("5")
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+texture = SubResource("ArcherTexture")
+scale = Vector3(1.0, 1.0, 1.0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape")
+
+[node name="ArrowSpawnPoint" type="Marker3D" parent="."]
+position = Vector3(0, 1.0, 0)
+
+[sub_resource id="ArcherTexture" type="AtlasTexture"]
+atlas = SubResource("ArcherAtlas")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource id="ArcherAtlas" type="Texture2D"]
+stream = ExtResource("ArcherSprite")
+
+[ext_resource type="Texture2D" path="res://art/generated/archer_idle_0_0.png" id="ArcherSprite"]
+
+[sub_resource id="CapsuleShape" type="CapsuleShape"]
+radius = 0.4
+height = 1.8

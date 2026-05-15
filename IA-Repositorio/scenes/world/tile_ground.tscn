@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3 uid="uid://tile_ground"]
+
+[ext_resource type="ShaderMaterial" path="res://shaders/pixel_art_sprite.gdshader" id="1"]
+
+[node name="Tile" type="StaticBody3D"]
+
+[node name="MeshInstance" type="MeshInstance3D" parent="."]
+mesh = SubResource("Mesh")
+
+[node name="MaterialOverride" type="ShaderMaterial" parent="MeshInstance"]
+material = SubResource("DefaultMaterial")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="."]
+shape = SubResource("Shape")
+
+[sub_resource id="Mesh" type="BoxMesh"]
+size = Vector3(1.0, 0.1, 1.0)
+
+[sub_resource id="Shape" type="BoxShape"]
+size = Vector3(1.0, 0.1, 1.0)
+
+[sub_resource id="DefaultMaterial" type="ShaderMaterial"]
+shader = ExtResource("1")
+shader_param/sprite_texture = SubResource("Texture")
+shader_param/sprite_size = Vector2(16.0, 16.0)
+shader_param/pixel_snap = 1.0
+shader_param/tint_color = Color(1.0, 1.0, 1.0, 1.0)
+
+[sub_resource id="Texture" type="StreamTexture"]
+stream = ExtResource("GrassTexture")
+
+[ext_resource type="Texture2D" path="res://art/generated/tile_grass.png" id="GrassTexture"]

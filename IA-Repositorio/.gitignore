@@ -1,0 +1,25 @@
+# Godot specific
+.godot/
+import/
+*.import
+*.translation
+
+# Editor
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+bin/
+build/
+
+# Exported game
+*.exe
+*.apk
+*.pck
+*.zip

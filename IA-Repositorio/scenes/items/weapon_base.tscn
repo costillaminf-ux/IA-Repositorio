@@ -1,0 +1,44 @@
+[gd_scene load_steps=3 format=3 uid="uid://weapon_base"]
+
+[ext_resource type="ShaderMaterial" path="res://shaders/weapon_glow.gdshader" id="1"]
+[ext_resource type="ShaderMaterial" path="res://shaders/pixel_art_sprite.gdshader" id="2"]
+
+[node name="Weapon" type="Node3D"]
+rotation = Vector3(0, 0, 0)
+
+[node name="MeshInstance" type="MeshInstance3D" parent="."]
+mesh = SubResource("Mesh")
+
+[node name="MaterialOverride" type="ShaderMaterial" parent="MeshInstance"]
+material = SubResource("DefaultMaterial")
+
+[node name="GlowEffect" type="MeshInstance3D" parent="."]
+visible = false
+mesh = SubResource("Mesh")
+material = SubResource("GlowMaterial")
+
+[node name="ParticleEmitter" type="GPUParticles3D" parent="."]
+visible = false
+amount = 0
+one_shot = false
+lifetime = 0.2
+pre_process = 0.0
+speed_scale = 1.0
+explosiveness = 0.5
+randomness = 0.5
+lifetime_randomness = 0.5
+speed_scale_randomness = 0.5
+
+[sub_resource id="Mesh" type="BoxMesh"]
+size = Vector3(0.2, 1.8, 0.2)
+
+[sub_resource id="DefaultMaterial" type="ShaderMaterial"]
+shader = ExtResource("2")
+shader_param/albedo = Color(0.6, 0.6, 0.6, 1)
+shader_param/use_vertex_color = true
+
+[sub_resource id="GlowMaterial" type="ShaderMaterial"]
+shader = ExtResource("1")
+shader_param/glow_tint = Color(1, 0.8, 0.4, 1)
+shader_param/glow_power = 2.0
+shader_param/pulse_speed = 1.0

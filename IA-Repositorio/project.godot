@@ -1,0 +1,137 @@
+[application]
+config/name="Aetherbound"
+config/description="HD-2D Action RPG - Open World Multiplayer"
+config/version="0.1.0"
+run/main_scene="res://scenes/ui/main_menu.tscn"
+config/icon="res://art/ui/icon.png"
+
+[rendering]
+renderer/rendering_method="vulkan"
+renderer/rendering_method.mobile="vulkan"
+renderer/threads/thread_model="multi-threaded"
+
+[rendering/lights_and_shadows]
+rendering/lights_and_shadows/positional_shadow/atlas_size=4096
+rendering/lights_and_shadows/directional_shadow/size=4096
+
+[rendering/environment]
+rendering/environment/defaults/glow_enabled=true
+rendering/environment/defaults/volumetric_fog_enabled=true
+rendering/environment/defaults/ssao_enabled=true
+rendering/environment/defaults/ssil_enabled=true
+
+[display]
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode="exclusive_fullscreen"
+window/dpi/allow_hidpi=true
+window/quality/vsync=1
+
+[physics]
+common/enable_pause_aware_picking=true
+2d/default_gravity=0
+
+[autoload]
+Globals="res://scripts/core/globals.gd"
+GameManager="res://scripts/core/game_manager.gd"
+InputHandler="res://scripts/core/input_handler.gd"
+MultiplayerManager="res://scripts/multiplayer/multiplayer_manager.gd"
+
+[input]
+input/pointing/emulate_touch_from_mouse=true
+
+move_forward={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":87), Object(InputEventKey,"keycode":4194320)]
+}
+move_back={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":83), Object(InputEventKey,"keycode":4194322)]
+}
+move_left={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":65), Object(InputEventKey,"keycode":4194319)]
+}
+move_right={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":68), Object(InputEventKey,"keycode":4194321)]
+}
+sprint={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":4194325)]
+}
+attack={
+"deadzone": 0.5,
+"events": [Object(InputEventMouseButton,"button_index":1)]
+}
+block={
+"deadzone": 0.5,
+"events": [Object(InputEventMouseButton,"button_index":2)]
+}
+dodge={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":32)]
+}
+interact={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":70)]
+}
+inventory={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":73)]
+}
+skill_tree={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":80)]
+}
+menu={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":4194305)]
+}
+zoom_in={
+"deadzone": 0.5,
+"events": [Object(InputEventMouseButton,"button_index":5)]
+}
+zoom_out={
+"deadzone": 0.5,
+"events": [Object(InputEventMouseButton,"button_index":4)]
+}
+skill_1={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":49)]
+}
+skill_2={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":50)]
+}
+skill_3={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":51)]
+}
+skill_4={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":52)]
+}
+skill_5={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":53)]
+}
+skill_6={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":54)]
+}
+skill_7={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":55)]
+}
+skill_8={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"keycode":56)]
+}
+
+[filesystem]
+import/resources/bundle=true
+
+[network]
+network/limits/max_packet_size=65536
+network/limits/bandwidth_limit=0
