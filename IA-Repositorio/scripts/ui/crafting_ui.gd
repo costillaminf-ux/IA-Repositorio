@@ -1,5 +1,6 @@
 class_name CraftingUI
 extends Control
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var profession_list: VBoxContainer
 @export var recipe_list: VBoxContainer

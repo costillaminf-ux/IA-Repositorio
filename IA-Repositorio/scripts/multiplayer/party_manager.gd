@@ -1,5 +1,6 @@
 class_name PartyManager
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 class PartyMember:
 	var peer_id: int

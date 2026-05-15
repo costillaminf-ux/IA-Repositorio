@@ -1,5 +1,6 @@
 class_name WorldGenerator
 extends Node3D
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var chunk_size: int = Globals.CHUNK_SIZE
 @export var view_distance: int = Globals.VIEW_DISTANCE

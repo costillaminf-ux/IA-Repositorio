@@ -110,7 +110,7 @@ func _item_equip_slot(item_id: String) -> EquipmentSlot:
 		"gloves": return EquipmentSlot.HANDS
 		"ring": return EquipmentSlot.RING1
 		"necklace": return EquipmentSlot.NECKLACE
-	return null
+	return EquipmentSlot.MAIN_HAND
 
 func has_item(item_id: String, quantity: int = 1) -> bool:
 	var count = 0

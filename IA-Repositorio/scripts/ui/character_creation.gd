@@ -1,5 +1,7 @@
 class_name CharacterCreation
 extends Control
+const AttributeSystem = preload("res://scripts/core/attribute_system.gd")
+const GameManager = preload("res://scripts/core/game_manager.gd")
 
 @export var name_input: LineEdit
 @export var class_preview: TextureRect
@@ -121,9 +123,8 @@ func _on_randomize() -> void:
 			attr_order[idx].value += 1
 	_update_points()
 
-func _on_name_changed(new_text: String) -> void {
+func _on_name_changed(new_text: String) -> void:
 	_update_points()
-}
 
 func _on_spin_changed(value: float) -> void:
 	_update_points()

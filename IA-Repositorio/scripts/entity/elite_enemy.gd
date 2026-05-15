@@ -1,5 +1,6 @@
 class_name EliteEnemy
 extends EnemyEntity
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var elite_type: String = "brute"  // brute, assassin, commander
 @export var enrage_threshold: float = 0.3  // Enrage when below this % health

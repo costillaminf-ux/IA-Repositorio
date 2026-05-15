@@ -1,5 +1,6 @@
 class_name CharacterSheet
 extends Control
+const PlayerEntity = preload("res://scripts/entity/player_entity.gd")
 
 @export var player_name_label: Label
 @export var level_label: Label

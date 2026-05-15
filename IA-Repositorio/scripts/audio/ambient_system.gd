@@ -1,5 +1,6 @@
 class_name AmbientSystem
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var fade_duration: float = 2.0
 @export var max_ambient_players: int = 4

@@ -1,5 +1,6 @@
 class_name QuestManager
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 var quest_definitions: Dictionary = {}
 var active_quests: Dictionary = {}  # quest_id -> Quest

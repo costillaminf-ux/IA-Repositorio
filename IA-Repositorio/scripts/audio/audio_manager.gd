@@ -1,5 +1,6 @@
 class_name AudioManager
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var master_bus: String = "Master"
 @export var music_bus: String = "Music"

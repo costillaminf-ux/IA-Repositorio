@@ -1,5 +1,6 @@
 class_name ProfessionSystem
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 class ProfessionData:
 	var profession: Globals.Profession

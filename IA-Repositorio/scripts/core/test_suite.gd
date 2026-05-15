@@ -1,5 +1,8 @@
 class_name TestSuite
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
+const AttributeSystem = preload("res://scripts/core/attribute_system.gd")
+const InventorySystem = preload("res://scripts/items/inventory_system.gd")
 
 class TestResult:
 	var name: String

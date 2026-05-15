@@ -1,5 +1,6 @@
 class_name GoblinEnemy
 extends EnemyEntity
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var attack_chain_chance: float = 0.4
 @export var flee_when_hurt: bool = true

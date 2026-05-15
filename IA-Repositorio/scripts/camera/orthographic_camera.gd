@@ -20,7 +20,7 @@ var velocity := Vector3.ZERO
 var is_rotating := false
 
 func _ready() -> void:
-	projection = Projection.Frustum ORTHOGONAL
+	projection = Camera3D.PROJECTION_ORTHOGONAL
 	size = ortho_size
 	_set_camera_transform()
 

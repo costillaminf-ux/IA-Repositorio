@@ -1,5 +1,6 @@
 class_name Projectile
 extends Area3D
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var speed: float = 15.0
 @export var damage: float = 10.0

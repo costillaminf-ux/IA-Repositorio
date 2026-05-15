@@ -1,5 +1,7 @@
 class_name MultiplayerManager
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
+const PlayerEntity = preload("res://scripts/entity/player_entity.gd")
 
 const PORT: int = 34567
 const MAX_PLAYERS: int = Globals.MAX_PLAYERS

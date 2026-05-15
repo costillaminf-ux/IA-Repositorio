@@ -1,5 +1,6 @@
 class_name AssetGenerator
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 static func generate_character_sprite(size: Vector2i = Vector2i(32, 48), color: Color = Color(0.3, 0.6, 0.9), weapon_type: Globals.WeaponType = Globals.WeaponType.SWORD, frame: int = 0) -> Image:
 	var img = Image.create(size.x, size.y, false, Image.FORMAT_RGBA8)

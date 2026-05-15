@@ -1,5 +1,8 @@
 class_name EnemyEntity
 extends CharacterBody3D
+const Globals = preload("res://scripts/core/globals.gd")
+const AttributeSystem = preload("res://scripts/core/attribute_system.gd")
+const CombatSystem = preload("res://scripts/combat/combat_system.gd")
 
 @export var enemy_type: String = "basic"
 @export var max_health: float = 50.0

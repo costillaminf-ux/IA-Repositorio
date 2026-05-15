@@ -1,5 +1,6 @@
 class_name WeatherSystem
 extends Node3D
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var current_weather: Globals.Weather = Globals.Weather.CLEAR
 @export var transition_duration: float = 5.0

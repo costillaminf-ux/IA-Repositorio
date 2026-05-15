@@ -1,5 +1,6 @@
 class_name AttributeSystem
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var level: int = 1
 @export var experience: int = 0

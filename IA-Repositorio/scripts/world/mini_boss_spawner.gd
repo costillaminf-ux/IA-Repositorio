@@ -1,5 +1,6 @@
 class_name MiniBossSpawner
 extends Node3D
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var region_name: String = "Everbright Fields"
 @export var mini_boss_type: String = ""

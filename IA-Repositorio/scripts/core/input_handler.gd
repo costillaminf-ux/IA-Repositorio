@@ -1,6 +1,9 @@
 class_name InputHandler
 extends Node
 
+const PlayerEntity = preload("res://scripts/entity/player_entity.gd")
+const OrthoCamera = preload("res://scripts/camera/orthographic_camera.gd")
+
 var player: PlayerEntity
 var camera: OrthoCamera
 

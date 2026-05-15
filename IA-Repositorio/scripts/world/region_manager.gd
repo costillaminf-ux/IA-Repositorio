@@ -1,5 +1,6 @@
 class_name RegionManager
 extends Node3D
+const Globals = preload("res://scripts/core/globals.gd")
 
 class Region:
 	var name: String

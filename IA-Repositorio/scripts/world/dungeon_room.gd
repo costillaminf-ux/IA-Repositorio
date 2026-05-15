@@ -1,5 +1,6 @@
 class_name DungeonRoom
 extends Node3D
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var room_type: DungeonGenerator.RoomType = DungeonGenerator.RoomType.NORMAL
 @export var room_width: int = 10

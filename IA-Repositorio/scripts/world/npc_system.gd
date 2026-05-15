@@ -1,5 +1,7 @@
 class_name NPCSystem
 extends Node3D
+const Globals = preload("res://scripts/core/globals.gd")
+const PlayerEntity = preload("res://scripts/entity/player_entity.gd")
 
 @export var npc_name: String = "Villager"
 @export var npc_title: String = ""

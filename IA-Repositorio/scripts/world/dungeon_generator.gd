@@ -1,5 +1,6 @@
 class_name DungeonGenerator
 extends Node3D
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var dungeon_width: int = 50
 @export var dungeon_depth: int = 50

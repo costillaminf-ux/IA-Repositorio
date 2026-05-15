@@ -1,10 +1,17 @@
-[gd_scene load_steps=6 format=3 uid="uid://player_scene"]
+[gd_scene load_steps=8 format=3 uid="uid://player_scene"]
 
 [ext_resource type="Script" path="res://scripts/entity/player_entity.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/core/attribute_system.gd" id="2"]
 [ext_resource type="Script" path="res://scripts/combat/combat_system.gd" id="3"]
 [ext_resource type="Script" path="res://scripts/combat/weapon_system.gd" id="4"]
 [ext_resource type="Script" path="res://scripts/skills/skill_tree.gd" id="5"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape"]
+radius = 0.4
+height = 1.5
+
+[sub_resource type="SphereShape3D" id="SphereShape"]
+radius = 1.0
 
 [node name="PlayerEntity" type="CharacterBody3D"]
 script = ExtResource("1")
@@ -21,8 +28,6 @@ script = ExtResource("4")
 [node name="SkillTree" type="Node" parent="."]
 script = ExtResource("5")
 
-[node name="Sprite3D" type="Sprite3D" parent="."]
-texture = ExtResource("placeholder")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 shape = SubResource("CapsuleShape")

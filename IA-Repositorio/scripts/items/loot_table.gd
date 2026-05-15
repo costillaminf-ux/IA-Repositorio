@@ -1,5 +1,6 @@
 class_name LootTable
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 class LootItem:
 	var item_id: String
@@ -35,7 +36,7 @@ def set_gold_range(min_gold: int, max_gold: int, chance: float = 0.5) -> void:
 	gold_max = max_gold
 	gold_chance = chance
 
-def get_loot(enemy_rarity: Globals.Rarity = Globals.Rarity.COMMON) -> Array:
+func get_loot(enemy_rarity: Globals.Rarity = Globals.Rarity.COMMON) -> Array:
 	var loot = Array()
 	
 	# Gold drop

@@ -1,5 +1,8 @@
 class_name CombatSystem
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
+const WeaponSystem = preload("res://scripts/combat/weapon_system.gd")
+const AttributeSystem = preload("res://scripts/core/attribute_system.gd")
 
 @export var max_health: float = 100.0
 @export var current_health: float = 100.0

@@ -1,3 +1,4 @@
+class_name Globals
 extends Node
 
 enum Element { PHYSICAL, FIRE, ICE, LIGHTNING, HOLY, DARK, POISON, ARCANE }
@@ -30,12 +31,12 @@ const BLOCK_DAMAGE_REDUCTION = 0.6
 const CRIT_MULTIPLIER_BASE = 1.5
 const WEAPON_TIER_MULTIPLIERS = [1.0, 1.25, 1.5, 1.8, 2.2, 2.7, 3.5, 5.0]
 
-func exp_for_level(level: int) -> int:
+static func exp_for_level(level: int) -> int:
 	return int(pow(level, EXP_CURVE_BASE) * 100)
 
-func attribute_bonus(value: int) -> float:
+static func attribute_bonus(value: int) -> float:
 	return value * ATTRIBUTE_SCALE
 
-func damage_after_defense(raw_damage: float, defense: float) -> float:
+static func damage_after_defense(raw_damage: float, defense: float) -> float:
 	var reduction = defense / (defense + 500.0)
 	return raw_damage * (1.0 - reduction)

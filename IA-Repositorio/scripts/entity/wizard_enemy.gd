@@ -1,5 +1,6 @@
 class_name WizardEnemy
 extends EnemyEntity
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var projectile_scene: PackedScene
 @export var spell_cooldown: float = 4.0

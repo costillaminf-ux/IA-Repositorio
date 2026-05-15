@@ -1,5 +1,6 @@
 class_name SlimeEnemy
 extends EnemyEntity
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var jump_chance: float = 0.3
 @export var jump_cooldown: float = 3.0

@@ -1,5 +1,6 @@
 class_name AntiCheat
 extends Node
+const PlayerEntity = preload("res://scripts/entity/player_entity.gd")
 
 @export var max_speed: float = 20.0
 @export var max_acceleration: float = 50.0

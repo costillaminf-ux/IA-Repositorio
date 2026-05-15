@@ -1,5 +1,6 @@
 class_name EnemySpawner
 extends Node3D
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var enemy_scene: PackedScene
 @export var spawn_radius: float = 10.0

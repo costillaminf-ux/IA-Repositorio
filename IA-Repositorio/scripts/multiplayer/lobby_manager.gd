@@ -1,5 +1,6 @@
 class_name LobbyManager
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var max_players: int = Globals.MAX_PLAYERS
 @export var server_name: String = "Aetherbound Server"

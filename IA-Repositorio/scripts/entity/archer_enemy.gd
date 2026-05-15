@@ -1,5 +1,6 @@
 class_name ArcherEnemy
 extends EnemyEntity
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var projectile_scene: PackedScene
 @export var attack_range: float = 12.0

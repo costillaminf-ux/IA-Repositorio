@@ -1,5 +1,11 @@
 class_name PlayerEntity
 extends CharacterBody3D
+const Globals = preload("res://scripts/core/globals.gd")
+const AttributeSystem = preload("res://scripts/core/attribute_system.gd")
+const CombatSystem = preload("res://scripts/combat/combat_system.gd")
+const WeaponSystem = preload("res://scripts/combat/weapon_system.gd")
+const SkillTree = preload("res://scripts/skills/skill_tree.gd")
+const OrthoCamera = preload("res://scripts/camera/orthographic_camera.gd")
 
 @export var speed: float = 5.0
 @export var sprint_multiplier: float = 1.6
@@ -96,7 +102,7 @@ func dodge() -> void:
 		velocity = dir * dodge_speed
 		attribute_system.add_mastery_exp("dodging", 3)
 
-def use_skill(skill_id: String) -> void:
+func use_skill(skill_id: String) -> void:
 	if combat_system.state == Globals.EntityState.STUNNED or combat_system.state == Globals.EntityState.DEAD:
 		return
 	var skill = skill_tree.get_skill(skill_id)
@@ -132,7 +138,7 @@ func sprint(active: bool) -> void:
 
 func get_interaction_target() -> Node:
 	var space = get_world_3d().direct_space_state
-	var query = PhysicsRayQueryParameters3D.new(Vector3.ZERO, Vector3.ZERO)
+	var query = PhysicsRayQueryParameters3D.new()
 	query.from = global_position + Vector3(0, 1.5, 0)
 	query.to = global_position + target_direction * 3.0
 	query.collision_mask = 1

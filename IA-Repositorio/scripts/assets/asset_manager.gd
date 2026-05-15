@@ -1,5 +1,6 @@
 class_name AssetManager
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 signal assets_loaded()
 signal asset_error(path: String, error: String)

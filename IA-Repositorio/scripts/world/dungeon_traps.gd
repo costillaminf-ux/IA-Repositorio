@@ -1,5 +1,6 @@
 class_name DungeonTrap
 extends Area3D
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var trap_type: String = "arrow"  # arrow, spike, fire, ice, lightning, poison
 @export var damage: float = 20.0

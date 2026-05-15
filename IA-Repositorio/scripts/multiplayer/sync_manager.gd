@@ -1,5 +1,7 @@
 class_name SyncManager
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
+const PlayerEntity = preload("res://scripts/entity/player_entity.gd")
 
 @export var tick_rate: float = Globals.TICK_RATE
 @export var interpolation_time: float = 0.1

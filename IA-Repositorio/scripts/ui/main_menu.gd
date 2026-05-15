@@ -1,20 +1,20 @@
 class_name MainMenu
 extends Control
+const SettingsMenu = preload("res://scripts/ui/settings_menu.gd")
+const GameManager = preload("res://scripts/core/game_manager.gd")
 
-@export var title_label: Label
-@export var subtitle_label: Label
-@export var version_label: Label
-@export var new_game_button: Button
-@export var load_game_button: Button
-@export var settings_button: Button
-@export var credits_button: Button
-@export var quit_button: Button
-@export var background_animation: Node
-@export var press_any_key_label: Label
-@export var main_panel: Panel
-@export var load_panel: Panel
 @export var settings_panel: SettingsMenu
 @export var credits_panel: Panel
+
+@onready var version_label: Label = $VersionLabel
+@onready var press_any_key_label: Label = $PressAnyKeyLabel
+@onready var main_panel: Panel = $MainPanel
+@onready var load_panel: Panel = $LoadPanel
+@onready var new_game_button: Button = $MainPanel/NewGame
+@onready var load_game_button: Button = $MainPanel/LoadGame
+@onready var settings_button: Button = $MainPanel/Settings
+@onready var credits_button: Button = $MainPanel/Credits
+@onready var quit_button: Button = $MainPanel/Quit
 
 var state: String = "title"  # title, main, load, settings, credits
 var show_title: bool = true

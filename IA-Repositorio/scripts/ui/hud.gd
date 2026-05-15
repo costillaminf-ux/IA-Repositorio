@@ -1,5 +1,6 @@
 class_name HUD
 extends CanvasLayer
+const PlayerEntity = preload("res://scripts/entity/player_entity.gd")
 
 @onready var health_bar: ProgressBar = $HealthBar
 @onready var mana_bar: ProgressBar = $ManaBar

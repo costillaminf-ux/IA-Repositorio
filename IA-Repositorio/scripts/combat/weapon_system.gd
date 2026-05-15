@@ -1,5 +1,7 @@
 class_name WeaponSystem
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
+const AttributeSystem = preload("res://scripts/core/attribute_system.gd")
 
 @export var weapon_name: String = "Starter Sword"
 @export var weapon_type: Globals.WeaponType = Globals.WeaponType.SWORD

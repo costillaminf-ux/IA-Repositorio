@@ -1,5 +1,6 @@
 class_name SkillTreeUI
 extends Control
+const SkillTree = preload("res://scripts/skills/skill_tree.gd")
 
 @export var skill_tree: SkillTree
 @export var skill_points_label: Label

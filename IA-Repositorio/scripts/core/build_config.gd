@@ -1,5 +1,6 @@
 class_name BuildConfig
 extends Node
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var game_version: String = "0.1.0"
 @export var build_number: int = 1

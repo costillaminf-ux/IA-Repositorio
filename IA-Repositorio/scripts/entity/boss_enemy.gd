@@ -1,5 +1,6 @@
 class_name BossEnemy
 extends EnemyEntity
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var boss_type: String = "dragon"  // dragon, lich, golem, demon_lord
 @export var phase_transitions: Array = []  // Array of { health_threshold: float, new_abilities: Array }

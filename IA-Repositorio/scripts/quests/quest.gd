@@ -1,5 +1,6 @@
 class_name Quest
 extends Resource
+const Globals = preload("res://scripts/core/globals.gd")
 
 @export var quest_id: String = ""
 @export var quest_name: String = "New Quest"
